@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">लॉगिन ऐप</string>
+    <string name="login_title">लॉगिन</string>
+    <string name="username">उपयोक्तानाम</string>
+    <string name="password">पासवर्ड</string>
+    <string name="login_button">लॉगिन</string>
+</resources>
